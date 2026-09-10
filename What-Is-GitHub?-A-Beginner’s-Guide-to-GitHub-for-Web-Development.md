@@ -2,6 +2,7 @@ GitHub is one of the most widely used platforms for storing, managing, and colla
 
 For beginners, GitHub can seem complicated because it involves terms such as repositories, commits, branches, and pull requests. However, once these concepts are understood, GitHub becomes a useful tool for managing web development projects.
 
+
 What Is GitHub?
 
 GitHub is a web-based platform built around Git, a version control system. It allows developers to store their source code in online repositories and manage changes made to a project over time.
@@ -18,6 +19,7 @@ Sharing projects with others
 
 GitHub can be used for small personal projects as well as large professional development teams.
 
+
 What Is Git?
 
 To understand GitHub, it is important to understand Git.
@@ -27,6 +29,7 @@ Git is a distributed version control system that records changes made to files. 
 For example, if a developer makes changes to a website and something goes wrong, Git can help identify previous versions of the files and restore an earlier version.
 
 Git works on a developer’s computer, while GitHub provides an online platform where Git repositories can be stored and shared.
+
 
 What Is a GitHub Repository?
 
@@ -44,6 +47,7 @@ Project instructions
 A repository also keeps track of changes made to the project.
 
 For example, a web development project may have a repository containing HTML, CSS, JavaScript, PHP, or other files required to build the website.
+
 
 How Does GitHub Work?
 
@@ -75,6 +79,7 @@ Other developers can review changes, contribute code, report issues, or work on 
 
 This workflow makes it easier to organize development work and track project history.
 
+
 What Is a GitHub Branch?
 
 A branch is a separate version of a project where developers can work on changes without immediately affecting the main project.
@@ -91,6 +96,7 @@ Once the changes are completed and reviewed, they can be merged into the main br
 
 Branches are particularly useful when multiple developers are working on the same project.
 
+
 What Is a Pull Request?
 
 A pull request is a way to propose changes to a repository.
@@ -98,6 +104,7 @@ A pull request is a way to propose changes to a repository.
 A developer can create a pull request after completing work on a separate branch. Other team members can then review the changes, discuss them, suggest improvements, and approve them before they are merged.
 
 Pull requests help development teams maintain code quality and reduce the risk of unwanted changes being added to a project.
+
 
 Why Is GitHub Useful for Web Development?
 
@@ -133,9 +140,10 @@ GitHub can be useful throughout the website development process. Developers can 
 
 For businesses building websites with WordPress, developers can also use Git-based workflows to manage custom themes, plugins, integrations, and other development files. 
 Businesses interested in understanding professional WordPress website development can explore the different development approaches, features, and services involved in building WordPress websites.
-For WordPress website development(https://yugtechnology.com/wordpress-development-company-in-india/)
+For WordPress website development: https://yugtechnology.com/wordpress-development-company-in-india/
 
 GitHub can also support custom website projects where developers need to manage unique functionality, integrations, and application code. When a website requires functionality beyond standard templates or plugins, custom web development can provide greater flexibility.
+
 
 GitHub vs Git: What Is the Difference?
 
@@ -147,6 +155,7 @@ GitHub is an online platform that provides hosting and collaboration features fo
 
 In simple terms, Git is the tool used for version control, while GitHub provides an online environment for storing and collaborating on Git projects.
 
+
 Is GitHub Only for Developers?
 
 No. Although GitHub is primarily associated with software development, it can be useful for other types of projects as well.
@@ -154,6 +163,7 @@ No. Although GitHub is primarily associated with software development, it can be
 Designers, technical writers, students, researchers, and project teams can use GitHub to manage documentation, collaborate on files, and maintain project histories.
 
 However, its biggest use remains software and web development.
+
 
 Is GitHub Free?
 
@@ -198,6 +208,7 @@ Yes. Beginners can learn GitHub by starting with basic concepts such as reposito
 Is GitHub useful for website development?
 
 Yes. GitHub can help developers manage website code, collaborate on development tasks, track changes, and maintain project history.
+
 
 Conclusion
 
